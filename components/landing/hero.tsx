@@ -5,13 +5,17 @@ import { Shield, TrendingUp } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useLanguage } from '@/components/providers/language-provider';
+import { DottedGlowBackground } from '../ui/dotted-glow-background';
 
 export function Hero() {
   const { t } = useLanguage();
   
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-white via-secondary/30 to-accent py-20 lg:py-32">
-      <div className="container px-4 mx-auto auto-center gap-12 lg-gap-20">
+    <section className="relative overflow-hidden bg-gradient-to-br from-white via-secondary/30 to-accent pt-15 pb-20 lg:pt-32 lg:pb-28">
+      <div className="absolute mask-t-from-[10%] mask-b-from-[50%] bottom-0 left-0 right-0 bg-tra w-full h-1/2">
+      <DottedGlowBackground/>
+        </div>
+      <div className="container relative z-10 px-4 mx-auto auto-center gap-12 lg-gap-20">
         <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
           {/* Left Content */}
           <div className="flex-1 space-y-8 text-center lg:text-left">
